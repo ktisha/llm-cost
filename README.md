@@ -100,9 +100,8 @@ Units are USD per 1M tokens. Run `llm-cost models` to see all built-in prices.
 
 ## Supported models
 
-OpenAI: `gpt-4o`, `gpt-4o-mini`, `gpt-4-turbo`, `gpt-3.5-turbo`, `o1`, `o1-mini`, `o3-mini`
+OpenAI: `gpt-4o`, `gpt-4o-mini`, `gpt-4-turbo`, `gpt-3.5-turbo`, `o1`, `o1-mini`, `o3-mini` \
 Anthropic: `claude-3-5-sonnet`, `claude-3-5-haiku`, `claude-3-opus`, `claude-3-haiku`
-Google: `gemini-1.5-pro`, `gemini-1.5-flash`, `gemini-2.0-flash`
 
 Unknown models record 0 cost — no error.
 
